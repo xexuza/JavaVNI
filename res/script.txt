@@ -1,0 +1,66 @@
+speaker: {name}
+music: intro.mp3
+background: bg_forest.jpg
+character: Hecate.fbx
+dialogue: Hello! my alias is Xor
+---
+speaker: {name}
+music: intro.mp3
+background: bg_forest.jpg
+character: Hecate.fbx
+dialogue: And your playing my game now..
+---
+speaker: {name}
+music: intro.mp3
+background: black.jpg
+character: Hecate_humming.fbx
+dialogue: It's built from Scratch 😁 
+---
+speaker: {name}
+music: intro.mp3
+background: black.jpg
+character: Hecate_humming.fbx
+dialogue: its from 0 to what it is now 😁 
+---
+speaker: {name}
+music: intro.mp3
+background: black.jpg
+character: Hecate_humming.fbx
+dialogue: but you ask why?? 🤔
+--- 
+speaker: {name}
+music: intro.mp3
+background: black.jpg
+character: Hecate_shock.fbx
+dialogue: it's mostly for a coding challenge so yep its developed in 15 days or below😱
+---
+speaker: {name}
+music: intro.mp3
+background: black.jpg
+character: Hecate_humming.fbx
+dialogue: but anyways enjoy the game make sure your 18+
+---
+speaker: {name}
+music: classic.mp3
+background: home.jpg
+character: ""
+dialogue: What happened?
+---
+speaker: Mom
+music: classic.mp3
+background: bg_forest.jpg
+character: ""
+dialogue: come here I'm going to tell you something
+---
+speaker: {name}
+music: classic.mp3
+background: bg_forest.jpg
+character: ""
+dialogue: coming!!
+---
+speaker: Mom
+music: classic.mp3
+background: bg_forest.jpg
+character: ""
+dialogue: we're going to our homeland
+---
